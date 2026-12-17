@@ -1,0 +1,10 @@
+{
+  "name": "Remix Kelas 5 Digital - Portal Belajar Interaktif",
+  "description": "Ruang belajar digital interaktif untuk guru dan murid Kelas 5 SD.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
